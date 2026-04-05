@@ -1,0 +1,81 @@
+# === Fuente ===
+font-family = JetBrainsMono Nerd Font
+font-size = 14
+font-thicken = true
+font-feature = calt
+font-feature = liga
+
+# === Tema ===
+theme = catppuccin-mocha
+
+# === Cursor ===
+cursor-style = bar
+cursor-style-blink = false
+
+# === Ventana ===
+window-padding-x = 16
+window-padding-y = 10
+window-padding-balance = true
+window-decoration = false
+background-opacity = 0.92
+background-blur-radius = 20
+resize-overlay = never
+window-save-state = always
+
+# === Shell ===
+shell-integration = detect
+shell-integration-features = cursor,sudo
+command = /bin/zsh -l -c "/opt/homebrew/bin/tmux new-session -A -s main"
+
+# === Mouse ===
+mouse-hide-while-typing = true
+
+# === Clipboard ===
+copy-on-select = clipboard
+
+# === Rendering ===
+adjust-cell-height = 2
+
+# === Keybindings (delegando a tmux) ===
+keybind = ctrl+shift+t=text:\x02c
+keybind = ctrl+shift+n=text:\x02c
+keybind = ctrl+shift+w=text:\x02x
+keybind = ctrl+shift+left=text:\x02p
+keybind = ctrl+shift+right=text:\x02n
+keybind = ctrl+shift+1=text:\x021
+keybind = ctrl+shift+2=text:\x022
+keybind = ctrl+shift+3=text:\x023
+keybind = ctrl+shift+4=text:\x024
+keybind = ctrl+shift+5=text:\x025
+keybind = ctrl+shift+plus=increase_font_size:1
+keybind = ctrl+shift+minus=decrease_font_size:1
+keybind = ctrl+shift+backspace=reset_font_size
+keybind = ctrl+shift+f=toggle_fullscreen
+
+keybind = shift+enter=text:\n
+keybind = cmd+f=search
+keybind = cmd+k=clear_screen
+keybind = cmd+shift+v=paste_from_clipboard
+keybind = cmd+shift+u=copy_url_to_clipboard
+keybind = cmd+shift+r=reload_config
+keybind = cmd+[=scroll_page_up
+keybind = cmd+]=scroll_page_down
+keybind = global:ctrl+backquote=toggle_quick_terminal
+
+# === Miscelánea ===
+confirm-close-surface = false
+gtk-single-instance = true
+
+# === Quick Terminal ===
+quick-terminal-animation = slide
+quick-terminal-position = top
+
+# === URLs ===
+url-enabled = true
+url-style = clickable
+
+# === Titlebar ===
+titlebar-style = transparent
+
+# === Mouse ===
+mouse-text-click = selection
